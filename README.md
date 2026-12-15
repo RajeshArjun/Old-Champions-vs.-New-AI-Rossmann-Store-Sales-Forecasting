@@ -5,6 +5,7 @@
 Rossmann managers plan staffing and inventory six weeks ahead, so a bad forecast costs money either way. If it's too high, stores are overstaffed and overstocked. If it's too low, shelves run empty and lines get long. We forecast six weeks of real 2015 sales in two ways: with new zero-shot foundation models from Amazon, Google and Salesforce, and with the gradient-boosting approach that won Kaggle in 2015. Both used the same data and the same rules, and both were checked against what actually happened.
 
 > **Result:** The 2015 approach still wins (**0.106 RMSPE**), but the best AI model came within about 2 points (**0.125**) with **zero training** on Rossmann data.
+>  **Read the full write-up on Medium:** [Old Champions vs. New AI](https://medium.com/@arjun.rajesh2022/old-champions-vs-new-ai-rossmann-blog-8dc3062f8ad3)
 
 ![Scoreboard](scoreboard.png)
 
